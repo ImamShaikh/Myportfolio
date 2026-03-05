@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Imam Shaikh</title>
+    <link rel="icon" type="image/png" href="image/Imam_Shaikh.png">
+    <link rel="stylesheet" href="Portfolio.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+</head>
+<body oncontextmenu="return false;">
+<!-- NAVBAR -->
+<header class="navbar">
+    <div class="logo">Imam Shaikh</div>
+    <nav>
+        <a href="#Home">Home</a>
+        <a href="#About">About</a>
+        <a href="#Skills">Skills</a>
+        <a href="#Certifications">Certifications</a>
+        <a href="#Projects">Projects</a>
+        <a href="#Contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="Home">
+    <div class="hero-left">
+        <div class="image-wrapper">
+            <img src="image/Imam_Shaikh.png" alt="Profile">
+        </div>
+    </div>
+
+    <div class="hero-right">
+        <h4>Hello, Myself</h4>
+        <h1>Imam Shaikh</h1>
+        <h2>And I'm a <span id="role"></span></h2>
+
+        <div class="social-icons">
+            <a href="https://www.linkedin.com/in/imam-shaikh-50aaa2359/"><i class="fab fa-linkedin-in"></i></a>
+            <a href="https://github.com/ImamShaikh"><i class="fab fa-github"></i></a>
+            <a href="https://www.hackerrank.com/profile/emamshaikh2003"><i class="fab fa-hackerrank"></i></a>
+            <a href="mailto:emamshaikh2003@gmail.com?subject=Regarding Job Opportunity"><i class="fas fa-envelope-open"></i></a>
+        </div>
+
+        <button class="btn" onclick="downloadCV()">Download CV</button>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="about" id="About">
+    <div class="about-content">
+        <h1>About <span>Me</span></h1>
+        <h2>I'm a <span id="roles">Imam Shaikh</span></h2>
+
+        <p>
+            As a computer engineering student, I am passionate about emerging technologies such as blockchain, data science, cybersecurity, and AI/ML.<br>
+            I enjoy continuous learning, reading self-help books for personal growth, and traveling to historical and cultural places. I strive to enhance my skills and contribute meaningfully to the tech community.
+        </p>
+
+        <!-- Extra content (hidden initially) -->
+        <div class="extra-content" id="extraContent">
+            <h3><i class="fa fa-book"></i> 
+                Educational Qualifications</h3>
+            <ul>
+                <li><strong>B.E. Computer Engineering</strong> | Savitribai Phule Pune University | CGPA : 7.3</li>
+                <li><strong>HSC</strong> | M.E.S. High school and Junior College | Percentage: 88.00% </li>
+                <li><strong>SSC</strong> | M.E.S. High school and Junior College | Percentage: 82.60% </li>
+            </ul>
+        </div>
+
+        <!-- Button ALWAYS stays last -->
+        <button class="btn" id="readMoreBtn">Read more</button>
+    </div>
+
+    <div class="about-image">
+        <img src="image/Imam_Shaikh.png" alt="Profile Image">
+    </div>
+</section>
+
+<!-- Skills Section -->
+<section class="skills" id="Skills">
+    <div class="skills-content">
+        <h1>My <span>Skills</span></h1>
+        <p>
+            I have hands-on experience with modern technologies and tools that help me build efficient, scalable, and user-friendly applications.
+        </p>
+
+    <div class="skills-grid">
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/HTML.png" alt="HTML">
+                <span class="skill-name">HTML</span>
+            </div>
+            
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/CSS.png" alt="CSS">
+                <span class="skill-name">CSS</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/JavaScript.png" alt="JavaScript">
+                <span class="skill-name">JavaScript</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/Python_Programming.png" alt="Python_Programming">
+                <span class="skill-name">Python</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/Django_framework_square.png" alt="Django">
+                <span class="skill-name">Django</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/MySQL.png" alt="MySQL">
+                <span class="skill-name">MySQL</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/Java.png" alt="Java">
+                <span class="skill-name">Java</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/React.png" alt="React">
+                <span class="skill-name">React</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/Bootstrap.png" alt="Bootstrap">
+                <span class="skill-name">Bootstrap</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tech">
+                    <i class="fa fa-cogs"></i> Technology
+                </span>
+                <img src="image/Cpp_Programming.png" alt="Cpp_Programming">
+                <span class="skill-name">C++</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tool">
+                    <i class="fa fa-wrench"></i> Tool
+                </span>
+                <img src="image/GIT.png" alt="Git">
+                <span class="skill-name">Git</span>
+            </div>
+
+            <div class="skill-card">
+                <span class="tag tool">
+                    <i class="fa fa-wrench"></i> Tool
+                </span>
+                <img src="image/VS_Code.png" alt="VS_Code">
+                <span class="skill-name">VS Code</span>
+            </div>
+            
+            <div class="skill-card">
+                <span class="tag tool">
+                    <i class="fa fa-wrench"></i> Tool
+                </span>
+                <img src="image/Linux.png" alt="Linux">
+                <span class="skill-name">Linux</span>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+<!-- Certifications Section -->
+<section class="certifications" id="Certifications">
+    <div class="cert-content">
+        <h1>My <span>Certifications</span></h1>
+        <p>A set of professional certifications earned through continuous learning that strengthen my technical foundation and support my journey as a skilled and adaptable computer engineering professional</p>
+
+        <div class="carousel-container" id="carousel">
+            <div class="carousel-track" id="carouselTrack">
+
+                <div class="cert-card">
+                    <img src="Certificates/Rubicon certificate.jpeg" alt="Python Certificate">
+                    <div class="cert-overlay">
+                        <h3>Python Programming</h3>
+                        <p>Issued by Rubicon Foundation</p>
+                        <i class="fa fa-eye view-btn" onclick="openModal(this)"></i>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <img src="Certificates/Udemy.jpg" alt="Udemy">
+                    <div class="cert-overlay">
+                        <h3>Master Python with Numpy </h3>
+                        <p>Issued by Udemy</p>
+                        <i class="fa fa-eye view-btn" onclick="openModal(this)"></i>
+                    </div>
+                </div>
+
+                <div class="cert-card">
+                    <img src="Certificates/Workshop PowerBI (2).jpg" alt="PowerBI">
+                    <div class="cert-overlay">
+                        <h3>PowerBI</h3>
+                        <p>Issued by Office Master</p>
+                        <i class="fa fa-eye view-btn" onclick="openModal(this)"></i>
+                    </div>
+                </div>
+                
+                <div class="cert-card">
+                    <img src="Certificates/GDGC certificate.jpeg" alt="GDGC">
+                    <div class="cert-overlay">
+                        <h3>GDGC Hackathon</h3>
+                        <p>Issued by GDGC</p>
+                        <i class="fa fa-eye view-btn" onclick="openModal(this)"></i>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Fullscreen Modal -->
+<div class="cert-modal" id="certModal">
+    <span class="close-btn" onclick="closeModal()">&times;</span>
+    <img id="modalImg">
+</div>
+
+<!-- My Projects Section -->
+<section class="projects" id="Projects">
+    <h1 class="section-title">My <span>Projects</span></h1>
+    <p class="section-desc">A curated collection of projects that highlight my skills in web development, data science, and real-world problem solving.
+     These projects reflect my ability to design, build, and deploy practical solutions using modern technologies and best practices.</p>
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="web-project">Web Projects</button>
+        <button class="filter-btn" data-filter="data-science">Data Science</button>
+        <button class="filter-btn" data-filter="data-analytics">Data Analytics</button>
+        <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
+    </div>
+
+    <div class="projects-grid">
+
+        <div class="project-card" data-category="web-project">
+            <img src="Project\Govind Ashramashala.png" alt="Bookyatra Project">
+
+            <div class="project-overlay">
+                <h3>Govind Ashramashala</h3>
+                <p>
+                    A local book exchange platform where users can exchange books
+                    through meetups or courier services.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://your-live-link.com" target="_blank" class="icon-btn">
+                        <i class="fa fa-eye"></i>
+                    </a>
+                    <a href="https://github.com/your-repo" target="_blank" class="icon-btn">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="project-card" data-category="data-analytics">
+            <img src="Project\Satrtup Funding.png" alt="College ERP">
+
+            <div class="project-overlay">
+                <h3>Startup Funding Analysis</h3>
+                <p>
+                  Startup funding analysis explores how investments are distributed across cities, domains, and growth stages, with hubs like Bengaluru, Mumbai, Delhi, Hyderabad, and Pune leading the ecosystem.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://your-live-link.com" target="_blank" class="icon-btn">
+                        <i class="fa fa-eye"></i>
+                    </a>
+                    <a href="https://github.com/ImamShaikh/Exploratory-Data-Analysis" target="_blank" class="icon-btn">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+       
+        <div class="project-card" data-category="web-project">
+            <img src="Project\Furni.png" alt="E-Furni">
+
+            <div class="project-overlay">
+                <h3>E-Furni</h3>
+                <p>
+                    An e-commerce platform for browsing, ordering and managing
+                    furniture products online.
+                </p>
+
+                <div class="project-links">
+                    <a href="https://your-live-link.com" target="_blank" class="icon-btn">
+                        <i class="fa fa-eye"></i>
+                    </a>
+                    <a href="https://github.com/ImamShaikh/e-funiture" target="_blank" class="icon-btn">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Contact Us Section -->
+<section class="contact" id="Contact">
+    <div class="contact-container">
+        <h1>Contact <span>Us</span></h1>
+        <p class="contact-desc">
+            Feel free to get in touch with me for collaborations, project discussions,
+            or any queries. I’m always open to new opportunities and ideas.
+        </p>
+
+        <form class="contact-form" id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p class="form-status" id="formStatus"></p>
+    </div>
+</section>
+
+<!-- Footer Section -->
+<!-- Footer Section -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <!-- Column 1 -->
+        <div class="footer-col">
+            <h3>My Interest</h3>
+            <ul>
+                <li><a href="#">Web Development</a></li>
+                <li><a href="#">Data Science</a></li>
+                <li><a href="#">Machine Learning</a></li>
+                <li><a href="#">Cybersecurity</a></li>
+            </ul>
+            <p class="copyright">© 2026 Imam_Shaikh.com</p>
+        </div>
+
+        <!-- Column 2 -->
+        <div class="footer-col">
+            <h3>Hobbies</h3>
+            <ul>
+                <li><a href="#">Playing Cricket</a></li>
+                <li><a href="#">Reading Books</a></li>
+                <li><a href="#">Traveling </a></li>
+            </ul>
+        </div>
+
+        <!-- Column 3 -->
+        <div class="footer-col">
+            <h3>Links</h3>
+            <ul>
+                <li><a href="#Home">Home</a></li>
+                <li><a href="#About">About</a></li>
+                <li><a href="#Certifications">Certifications</a></li>
+                <li><a href="#Skills">Skills</a></li>
+                <li><a href="#Projects">Projects</a></li>
+                <li><a href="#Contact">Contact</a></li>
+            </ul>
+        </div>
+
+        <!-- Column 4 -->
+        <div class="footer-col">
+            <h3>Follow Me</h3>
+            <div class="social-icons">
+                <a href="https://www.linkedin.com/in/imam-shaikh-50aaa2359/"><i class="fa fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa fa-facebook"></i></a>
+                <a href="#"><i class="fa fa-instagram"></i></a>
+                <a href="#"><i class="fa fa-twitter"></i></a>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html>
